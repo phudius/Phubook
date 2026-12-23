@@ -192,6 +192,9 @@ a{text-decoration:none;color:inherit}
 
 .profile-actions{
   margin-top:12px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
 }
 
 .contact-btn{
@@ -214,6 +217,11 @@ a{text-decoration:none;color:inherit}
 .contact-btn img{
   width:16px;
   height:16px;
+}
+
+/* Make the blue LinkedIn icon white on the blue button */
+.linkedin-icon{
+  filter:brightness(0) invert(1);
 }
 
 .layout{
@@ -633,6 +641,14 @@ a{text-decoration:none;color:inherit}
             <a class="contact-btn" href="mailto:refractory.liveid@gmail.com">
               <img src="images/mail.svg" alt="">
               Contact Me
+            </a>
+
+            <a class="contact-btn"
+               href="https://www.linkedin.com/in/phuwadech-klinklay"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img class="linkedin-icon" src="images/linkedin.svg" alt="">
+              LinkedIn
             </a>
           </div>
         </div>
